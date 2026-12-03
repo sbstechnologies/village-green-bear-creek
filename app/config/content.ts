@@ -25,15 +25,15 @@ export const siteConfig = {
 
 export const lookLeaseSpecial = {
   id: "look",
-  badge: "LOOK & LEASE SPECIAL",
-  text: "$300 Off All Floor Plans + $99 Application & Admin Fee. Move in by December 31, 2026!",
+  badge: "DECEMBER SPECIALS",
+  text: "First Full Month Free OR $300 Off + Credited App & Admin Fee (24–48 Hr Look & Lease)!",
 };
 
 export const floorPlansSpecial = {
   id: "floor-plans-special",
-  badge: "LOOK & LEASE SPECIAL",
-  headline: "Special Promotion - Huge Specials",
-  badges: ["$300 Off All 1BR & 2BR", "$99 App & Admin Fee"],
+  badge: "DECEMBER SPECIALS",
+  headline: "Choose Your December Offer ",
+  badges: ["First Full Month Free OR $300 Off", "Credited App & Admin Fee"],
   phone: "(817) 267-1551",
   tel: "tel:+18172671551",
 };
@@ -41,10 +41,10 @@ export const floorPlansSpecial = {
 export const lookLeaseOffer = {
   id: "look-lease-offer",
   tagline: "LIMITED TIME OFFER",
-  title: "Look & Lease Special",
+  title: "December Special & Look & Lease Offer",
   subtext:
-    "Save $300 on all 1 and 2 bedroom floor plans with reduced $99 fees.",
-  highlight: " Must move in by December 31, 2026!",
+    "Choose our current $300 off 1 & 2 BR rent discount special OR First Full Month Free (instead of reduced rent; applies to the next full month if moving in before the 20th, or the 2nd full month if after the 20th). App & admin fee credited when applying immediately or within 24–48 hours.",
+  highlight: "Move in by December 31, 2026. Restrictions apply.",
   buttonText: "Call Now: (817) 267-1551",
   buttonHref: "tel:+18172671551",
 };
@@ -59,16 +59,15 @@ export const PromoCardWidgetConfig = {
 
   cards: [
     {
-      title: "Huge Leasing Specials",
-      text: "Save ",
-      highlight:
-        "$300 off all 1 and 2 bedroom floor plans with reduced $99 fees.",
+      title: "Choose Your December Special  —",
+      text: "$300 Off 1 & 2 BRs OR First Full Month Free (instead of reduced rent: next full month for move-ins before the 20th, or 2nd full month for move-ins after the 20th).",
+      highlight: "",
       suffix: "",
       theme: "orange",
     },
     {
-      title: "Contact Us Today",
-      text: "Call us right now for details.",
+      title: "24–48 Hr Look & Lease — ",
+      text: "Apply immediately or within 24–48 hours for a credited app & admin fee.",
       highlight: "Must move in by December 31, 2026.",
       suffix: "Restrictions apply.",
       theme: "blue",
