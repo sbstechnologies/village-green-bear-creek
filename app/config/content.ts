@@ -697,7 +697,7 @@ export const leasePortalConfig = {
       code: "A1",
       label: "1 BR · 1 BA",
       area: "597 sq ft",
-      price: "$999/mo",
+      price: "$925/mo",
       beds: 1,
     },
     {
@@ -1081,7 +1081,7 @@ export const homePageConfig = {
 export const plans = {
   A1: {
     title: "Plan A1 · 1 Bedroom · 1 Bath",
-    price: "$999/mo",
+    price: "$925/mo",
     area: "597 sq ft",
     img: images.floor1,
     bed: "1 Bedroom",
@@ -1225,7 +1225,7 @@ export const floorPlans: FloorPlan[] = [
     beds: "1 Bedroom",
     baths: "1 Bath",
     area: "597",
-    price: "$999/mo",
+    price: "$925/mo",
     available: "3 available units",
     popular: false,
     tags: [

@@ -820,7 +820,7 @@ export default function Floor() {
               [String(planCount), "FLOOR PLANS"],
               [String(oneBedroomCount + twoBedroomCount), "UNITS AVAILABLE"],
               ["597 - 1,102", "Sq Ft Range"],
-              ["$ 999", "STARTING FROM"],
+              ["$ 925", "STARTING FROM"],
             ].map(([value, label]) => (
               <div key={label}>
                 <h2 className="font-[Instrument_Serif] text-[34px] leading-none tracking-[-0.05em] text-white">

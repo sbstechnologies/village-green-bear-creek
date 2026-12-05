@@ -49,7 +49,7 @@ const bedroomDefaults: Record<BedroomType, string> = {
 };
 
 const bedroomPricing: Record<BedroomType, string> = {
-  "1bed": "$999/mo",
+  "1bed": "$925/mo",
   "2bed": "$1,475/mo",
 };
 
